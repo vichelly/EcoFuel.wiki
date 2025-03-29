@@ -7,9 +7,7 @@
 3. Riscos (v1.0) <br> 
 4. Backlog (v1.0) <br> 
 5. Documentação (v1.0)
-6. 
 
-## Baselines
 
 ## Controle de Mudanças
 
