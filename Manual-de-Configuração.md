@@ -1,5 +1,12 @@
 ## Itens de Configuração (IC's)
 
+1. Canvas<br>
+2. Documento de Modelagem
+> Modelo To Be<br>
+> Casos de Uso
+Riscos
+Backlog
+
 1. Código-fonte
 * Código do software para análise de preços de combustíveis
 * Scripts de integração com APIs de preços de combustíveis
