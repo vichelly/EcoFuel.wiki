@@ -1,4 +1,4 @@
-1.	Listar os itens de configuração (IC's) do seu projeto
+	Listar os itens de configuração (IC's) do seu projeto
 
 1. Código-fonte
 •	Código do software para análise de preços de combustíveis
