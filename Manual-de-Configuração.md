@@ -21,3 +21,9 @@
 •	Design do aplicativo
 6. Infraestrutura e Hospedagem
 •	Servidores para armazenar e processar dados
+
+## Diretrizes de Identificação das IC's
+
+## Regras para organização das IC's
+
+## Regras de controle de mudanças e versionamente IC's
