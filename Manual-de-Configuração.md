@@ -1,12 +1,12 @@
 ## Itens de Configuração (IC's)
 
 1. Código-fonte
-•	Código do software para análise de preços de combustíveis
-•	Scripts de integração com APIs de preços de combustíveis
-•	Interface do usuário 
+* Código do software para análise de preços de combustíveis
+* Scripts de integração com APIs de preços de combustíveis
+* Interface do usuário 
 2. Banco de Dados
-•	Base de dados para armazenar históricos de preços
-•	Estrutura para cadastro de usuários e preferências
+* Base de dados para armazenar históricos de preços
+* Estrutura para cadastro de usuários e preferências
 3. APIs e Integrações
 •	APIs externas para obtenção dos preços de combustíveis 
 4. Documentação
