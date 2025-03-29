@@ -10,7 +10,7 @@
 6. 
 
 ## Baselines
-[Canvas - EcoFuel (2).pptx](https://github.com/user-attachments/files/19521688/Canvas.-.EcoFuel.2.pptx)
+
 ## Controle de Mudanças
 
 ## Controle de Versão
