@@ -8,8 +8,6 @@
 4. Backlog (v1.0) <br> 
 5. Documentação (v1.0)
 
-
 ## Controle de Mudanças
 
-## Controle de Versão
 
