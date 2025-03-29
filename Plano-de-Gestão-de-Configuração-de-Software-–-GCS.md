@@ -1,0 +1,23 @@
+1.	Listar os itens de configuração (IC's) do seu projeto
+
+1. Código-fonte
+•	Código do software para análise de preços de combustíveis
+•	Scripts de integração com APIs de preços de combustíveis
+•	Interface do usuário 
+2. Banco de Dados
+•	Base de dados para armazenar históricos de preços
+•	Estrutura para cadastro de usuários e preferências
+3. APIs e Integrações
+•	APIs externas para obtenção dos preços de combustíveis 
+4. Documentação
+•	Canvas do projeto
+•	Modelos de Negócio e Requisitos
+•	Lista de serviços
+•	Contratos de serviço
+•	Estratégias de teste
+•	Plano de gerenciamento de serviços
+5. Recursos Visuais e Gráficos
+•	Ícones e gráficos para exibição dos preços e variações
+•	Design do aplicativo
+6. Infraestrutura e Hospedagem
+•	Servidores para armazenar e processar dados
