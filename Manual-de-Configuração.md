@@ -1,4 +1,4 @@
-## Itens de configuração (IC's)
+## Itens de Configuração (IC's)
 
 1. Código-fonte
 •	Código do software para análise de preços de combustíveis
@@ -24,6 +24,6 @@
 
 ## Diretrizes de Identificação das IC's
 
-## Regras para organização das IC's
+## Regras para Organização das IC's
 
-## Regras de controle de mudanças e versionamente IC's
+## Regras de Controle de Mudanças e Versionamente das IC's
