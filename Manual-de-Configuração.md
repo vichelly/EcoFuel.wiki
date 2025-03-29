@@ -3,10 +3,9 @@
 1. Canvas<br>
 2. Documento de Modelagem
 > Modelo To Be <br>
-> Casos de Uso
-<br>
-Riscos<br>
-Backlog
+> Casos de Uso <br>
+3. Riscos<br>
+4. Backlog
 
 
 1. Código-fonte
