@@ -322,3 +322,5 @@ Notícias por push ou e-mail<br>
 RNF01 - Obter dados de preços de combustíveis de fontes confiáveis (API externa ANP).<br>
 RNF02 - A plataforma deve ser acessível via dispositivos móveis (Android/iOS).<br>
 RNF03 – Bancos de dados para disponibilizar Histórico de Preços de Combustíveis da ANP
+
+_v1.0_
