@@ -163,53 +163,43 @@ mais precisamente sua modelagem.
 ## Diagrama de Casos de uso
 
 1.	Combustível custo-benefício<br><br>
-![image](https://github.com/user-attachments/assets/392799af-a5f7-4de9-992b-a058db57f59b)<br><br>
+![Diagrama de caso de uso](https://github.com/user-attachments/assets/b4ed1811-5fbe-4fe4-a9a0-bcc78a2d72c6)<br><br>
 
-| Identificação | Combustível Melhor Custo-Benefício |
+| Identificação | Requisita combustível Melhor Custo-Benefício |
 | ---------------- | ------------------------------ |
 | *Descrição* | O usuário solicita ao aplicativo a melhor opção de combustível em termos de custo-benefício. O sistema realiza a busca dos postos próximos e compara os preços e dados obtidos via API, retornando a melhor alternativa para abastecimento.|
-| *Atores* | Motorista/Empresas de Transporte e App |
+| *Atores* | Motorista/Empresas de Transporte |
 | *Pré-Condição* | Possuir o aplicativo |
 | *Pós-Condição* | - |
 | *Fluxo Principal* | 1. O usuário requisita a melhor opção de combustível<br> 2. Usuário fornece sua localização atual <br>3. Aplicativo recebe localização e armazena |
 | *Fluxo Alternativo* | - |
 
-| Identificação | Localização atual |
-| ---------------- | ------------------------------ |
-| *Descrição* | O aplicativo obtém a localização atual do usuário para auxiliar na busca dos postos de combustível mais próximos. |
-| *Atores* | App e API |
-| *Pré-Condição* | Cliente ter fornecido localização |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. Aplicativo envia localização do usuário para a API<br> 2. API recebe dados e armazena |
-| *Fluxo Alternativo* | - |
-
-| Identificação | Postos próximos |
+| Identificação | Buscar dados de postos próximos |
 | ---------------- | ------------------------------ |
 | *Descrição* | A API fornece ao aplicativo os dados sobre os postos de combustíveis disponíveis na região do usuário. |
-| *Atores* | App e API |
+| *Atores* | API |
 | *Pré-Condição* | Cliente ter fornecido localização |
 | *Pós-Condição* | - |
 | *Fluxo Principal* | 1. O aplicativo requisita os postos mais próximos com base na localização do usuário.<br> 2. A API busca as informações disponíveis e retorna os dados ao aplicativo. <br>3. O aplicativo recebe os dados dos postos, incluindo preços e disponibilidade. |
 | *Fluxo Alternativo* | - |
 
-| Identificação | Comparação de dados |
+| Identificação | Visualizar comparação de dados |
 | ---------------- | ------------------------------ |
 | *Descrição* | O aplicativo compara os dados dos postos retornados pela API
 para indicar a melhor opção ao usuário |
-| *Atores* | App e Motoristas/Empresas de Transporte |
+| *Atores* | Motoristas/Empresas de Transporte |
 | *Pré-Condição* | Cliente ter fornecido localização |
 | *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo recebe os dados dos postos mais próximos<br> 2. É realizada a comparação dos preços dos combustíveis e
-outros critérios relevantes. <br>3. O melhor custo-benefício é calculado <br>4. O resultado é apresentado ao usuário. |
+| *Fluxo Principal* | 1. O aplicativo recebe os dados dos postos mais próximos<br> 2. É realizada a comparação dos preços dos combustíveis e outros critérios relevantes. <br>3. O melhor custo-benefício é calculado <br>4. O resultado é apresentado ao usuário. |
 | *Fluxo Alternativo* | - |
 
 2.	Gráfico de média histórica<br><br>
-![image](https://github.com/user-attachments/assets/dc21470f-bd04-4223-b494-c53be27092be)<br><br>
+![Diagrama de caso de uso (1)](https://github.com/user-attachments/assets/90e32c45-b1b1-48d3-8c27-e96d847ed67c)<br><br>
 
 | Identificação | Busca Média de Preço |
 | ---------------- | ------------------------------ |
 | *Descrição* | O usuário solicita ao aplicativo a média dos preços de combustível dentro de um ano |
-| *Atores* | Motorista/Empresas de Transporte e App |
+| *Atores* | Motorista/Empresas de Transporte |
 | *Pré-Condição* | Possuir o aplicativo |
 | *Pós-Condição* | - |
 | *Fluxo Principal* | 1. O usuário acessa a funcionalidade de busca média de preço<br> 2. O aplicativo recebe a solicitação do cliente |
