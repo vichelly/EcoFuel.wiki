@@ -115,7 +115,8 @@ mais precisamente sua modelagem.
 | *Dados de Saída* | Aviso de cadastro bem sucedido |
 
 4.	Notificações<br><br>
-![Notifacao](https://github.com/user-attachments/assets/8e190760-4f10-480a-b4a8-5392396f8555)<br><br>
+![Diagrama em branco](https://github.com/user-attachments/assets/737b5d51-1379-448a-915b-a8780a6af4c7)
+<br><br>
 
 | | |
 | ---------------- | ------------------------------ |
