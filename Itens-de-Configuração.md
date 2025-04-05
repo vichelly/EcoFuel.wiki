@@ -43,3 +43,4 @@ Explicação de utilização do aplicativo e suas funcionalidades
 * v1.01 - v1.0x: versão revisada pelo PO com a marcação do que deve ser alterado.
 * v1.1 - v1.x: versão alterada pelo Dev após orientações do PO
 * v1.x (baseline): versão final da IC's
+* v0.0 ou n/d: Alterações não relacionadas ao foco principal da IC
