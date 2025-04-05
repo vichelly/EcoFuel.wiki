@@ -9,14 +9,17 @@ Usado para mapear rapidamente a visão do projeto, stakeholders, necessidades e 
 
 Compreensão do estado atual (As Is), definição do estado desejado (To Be) e modelagem de como o sistema será usado (Casos de Uso).<br>
 
-03 - Cronograma<br>
-Planejamento das atividades ao longo do tempo (prazos, entregas, dependências).
+03 - Backlog<br>
+Backlog de Produto (Histórias de usuário, critérios de aceitação e priorização de histórias)
 
 04 - Riscos<br>
 Identificação e análise de riscos que podem impactar o projeto.<br>
 
-05 - Backlog<br>
-Backlog de Produto (Histórias de usuário, critérios de aceitação e priorização de histórias)
+05 - Planejamento<br>
+* Cronograma
+* Quadro Kanban<br>
+
+Planejamento das atividades ao longo do tempo (prazos, entregas, dependências).
 
 06 - Documentação<br>
 Explicação de utilização do aplicativo e suas funcionalidades
