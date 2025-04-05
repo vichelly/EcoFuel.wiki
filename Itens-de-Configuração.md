@@ -2,13 +2,12 @@
 
 01 - Canvas<br>
 Usado para mapear rapidamente a visão do projeto, stakeholders, necessidades e proposta de valor.<br><br>
-
 02 - Modelagem de Negocio 
 * As Is
 * To Be
 * Casos de Uso<br>
 
-Compreensão do estado atual (As Is), definição do estado desejado (To Be) e modelagem de como o sistema será usado (Casos de Uso).<br><br>
+Compreensão do estado atual (As Is), definição do estado desejado (To Be) e modelagem de como o sistema será usado (Casos de Uso).<br>
 
 03 - Cronograma<br>
 Planejamento das atividades ao longo do tempo (prazos, entregas, dependências).
