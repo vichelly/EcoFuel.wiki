@@ -34,7 +34,8 @@ Explicação de utilização do aplicativo e suas funcionalidades
 ## Organização dos IC's
 
 * As IC's serão organizadas baseando-se no ciclo de vida do projeto. 
-* Todos os sub-itens serão adicionados dentro da IC, sendo adicionados de acordo com a sua ordem de criação
+* Uma IC pode agrupar outras IC's (Ex: Modelagem de Negocio)
+* Todos os sub-itens são adicionados dentro da IC de acordo com a sua ordem de criação
 
 ## Controle de mudança e versionamento
 
