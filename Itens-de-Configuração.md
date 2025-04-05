@@ -1,14 +1,26 @@
 ## Itens de Configuração (IC's)
 
 01 - Canvas<br>
-02 - Backlog<br>
-03 - Modelagem de Negocio 
+Usado para mapear rapidamente a visão do projeto, stakeholders, necessidades e proposta de valor.<br><br>
+
+02 - Modelagem de Negocio 
 * As Is
 * To Be
 * Casos de Uso<br>
 
+Compreensão do estado atual (As Is), definição do estado desejado (To Be) e modelagem de como o sistema será usado (Casos de Uso).<br><br>
+
+03 - Cronograma<br>
+Planejamento das atividades ao longo do tempo (prazos, entregas, dependências).
+
 04 - Riscos<br>
-05 - Documentação
+Identificação e análise de riscos que podem impactar o projeto.<br>
+
+05 - Backlog<br>
+Backlog de Produto (Histórias de usuário, critérios de aceitação e priorização de histórias)
+
+06 - Documentação<br>
+Explicação de utilização do aplicativo e suas funcionalidades
 
 ## Identificação de IC's
 
