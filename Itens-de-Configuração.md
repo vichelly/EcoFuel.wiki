@@ -12,16 +12,19 @@ Compreensão do estado atual (As Is), definição do estado desejado (To Be) e m
 03 - Backlog<br>
 Backlog de Produto (Histórias de usuário, critérios de aceitação e priorização de histórias)
 
-04 - Riscos<br>
+04- Estimativas<br>
+Estimar a complexidade usando a técnica pontos por casos de uso, junto com a estimativa do esforço, prazo e custos do projeto, levando em consideração a estimativa de complexidade.
+
+05 - Riscos<br>
 Identificação e análise de riscos que podem impactar o projeto.<br>
 
-05 - Planejamento<br>
+06 - Planejamento<br>
 * Cronograma
 * Quadro Kanban<br>
 
 Planejamento das atividades ao longo do tempo (prazos, entregas, dependências).
 
-06 - Documentação<br>
+07 - Documentação<br>
 Explicação de utilização do aplicativo e suas funcionalidades
 
 ## Identificação de IC's
