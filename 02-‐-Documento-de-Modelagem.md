@@ -7,7 +7,7 @@ mais precisamente sua modelagem.
 
 ## Modelo To Be
 
-1.	Combustível custo-benefício<br><br>
+1.	Comparação de combustíveis<br><br>
 ![Combusta](https://github.com/user-attachments/assets/f157a234-a9a6-4ef2-8b98-3a67b91cd160)<br><br>
 
 | | |
@@ -83,7 +83,7 @@ mais precisamente sua modelagem.
 | *Detalhamento do passo a passo da tarefa* | O usuário consegue visualizar o gráfico que queria  |
 | *Dados de Saída* | Gráfico histórico |
 
-3.	Cadastro no sistema<br><br>
+3.	Cadastro/Login no sistema<br><br>
 ![Cadastrao](https://github.com/user-attachments/assets/b798548f-c7c1-4250-83c1-b0a9c046d71b)<br><br>
 
 | | |
@@ -162,7 +162,7 @@ mais precisamente sua modelagem.
 
 ## Diagrama de Casos de uso
 
-1.	Combustível custo-benefício<br><br>
+1.	Comparação de combustíveis<br><br>
 ![Diagrama de caso de uso](https://github.com/user-attachments/assets/b4ed1811-5fbe-4fe4-a9a0-bcc78a2d72c6)<br><br>
 
 | Identificação | UC-01 Requisita combustível Melhor Custo-Benefício |
@@ -223,7 +223,7 @@ para indicar a melhor opção ao usuário |
 | *Fluxo Principal* | 1. O aplicativo mostra ao cliente o gráfico criado<br> 2. O usuário visualiza o gráfico |
 | *Fluxo Alternativo* | - |
 
-3.	Cadastro no sistema<br><br>
+3.	Cadastro/Login no sistema<br><br>
 ![Diagrama de caso de uso (6)](https://github.com/user-attachments/assets/192b384f-60b5-4656-affc-68c930649c69)<br><br>
 
 | Identificação | UC-01 Requisitar acesso ao sistema |
