@@ -2,7 +2,7 @@
 
 ID | Riscos | Probabilidade | Impacto | Importância
 -- | -- | -- | -- | --
-RISK1 | Dados errados/ fora do ar API ANP | MÉDIO | ALTO | ALTO
+RISK1 | Dados da API ANP incorretos | MÉDIO | ALTO | ALTO
 RISK2 | Possíveis cálculos imprecisos | BAIXO | ALTO | MÉDIO
 RISK3 | Baixa adesão por usuários | MÉDIO | MÉDIO | MÉDIO
 RISK4 | Risco de segurança de dados | MÉDIO | ALTO | ALTO
@@ -16,7 +16,7 @@ RISK10 | API fora do ar | MÉDIO | ALTO | ALTO
 ## Ações de Mitigação
 ID | Riscos | Ação de Mitigação   (PROBABILIDADE) | Ação de Mitigação (IMPACTO)
 -- | -- | -- | --
-RISK1 | Dados errados API ANP | Confirmar a veracidade das informações da   ANP | Fornecer informações de contato para que os   usuários possam obter suporte
+RISK1 | Dados da API ANP incorretos | Confirmar a veracidade das informações da   ANP | Fornecer informações de contato para que os   usuários possam obter suporte
 RISK2 | Possíveis cálculos imprecisos | Realizar estudo com matemáticos   especialistas | Permitir que usuários relatem erros no   cálculo
 RISK3 | Baixa adesão por usuários | Criar uma experiência de UX única | Oferecer features adicionais que agreguem   valor ao usuário
 RISK4 | Risco de segurança de dados | Medidas robustas de segurança de dados | Comunicar violações de dados aos usuários e   autoridades de forma transparente
@@ -30,6 +30,6 @@ RISK10 | API fora do ar | Estabelecer um contato direto com a ANP   para relatar
 ## Ações de Contingencia de Riscos de nivel Alto
 ID | Descrição do risco | Ação de Contingencia
 -- | -- | --
-RISK1, RISK 10 | Dados errados API ANP/   fora do ar | Desenvolver uma API para   consumo próprio
-RISK4 | Risco de segurança de   dados | Contratar uma consultoria   de segurança
+RISK1, RISK 10 | Dados da API incorretos/ fora do ar | Desenvolver uma API para   consumo próprio
+RISK4 | Risco de segurança de dados | Contratar uma consultoria de segurança
 RISK7 | Plataformas concorrentes | Investir no Marketing   digital para captar mais clientes
