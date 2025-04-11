@@ -1,1 +1,23 @@
-a
+## Estimativa de Complexidade
+
+UCS | Tipo de interação | Regras de negócio | Entidades | Tipos de manipulação | Total de PNAs
+-- | -- | -- | -- | -- | --
+UC-01 - Comparação de combustíveis | Interface gráfica, Consulta a API ~ 1 + 3 | Localização automática, comparação de preços ~ 2 | 0 | Leitura de dados (ler), processamento(criar) ~ 2 | 8
+UC-02 - Gráfico de média histórica | Interface, API ~ 2 | Gráfico deve ter o período de 1 ano do preço ~ 1 | 0 | Consulta a API(ler), renderizar  gráficos(criar) ~ 2 | 5
+UC-03 - Cadastro / Login no sistema | Interface ~ 3 | Validação de dados, personalização de preferências ~ 2 | Usuário ~ 1 | Inserção no sistema (criar), atualização no perfil (atualizar) ~ 3 | 9
+UC-04 - Notificações | API ~ 1 | Notícias por push ou e-mail ~ 1 | 0 | Envio de mensagem (criar) ~ 2 | 4
+<br><br>
+
+Coeficiente | PA | DA | PUC
+-- | -- | -- | --
+1 | 8 | 18 | 4
+1 | 5 | 18 | 2,5
+1 | 9 | 18 | 4,5
+1 | 4 | 18 | 2
+
+Total PUC = 13 
+
+
+
+
+
