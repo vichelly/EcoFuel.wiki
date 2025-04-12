@@ -29,8 +29,12 @@ UC-03 | 90 | 3,75 | 6300
 UC-04 | 40 | 1,6 | 2800
 
 
-
-
+<br/>
+Esforço Total = 260 horas
+<br/>
+Prazo Total = 10,65 + (10,65 * 0,2) = 12,78
+<br/>
+Custo Total = R$ 18.200
 
 
 
