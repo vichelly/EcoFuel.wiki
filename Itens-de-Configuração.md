@@ -41,9 +41,9 @@ Explicação de utilização do aplicativo e suas funcionalidades
 * Todos os sub-itens são adicionados dentro da IC de acordo com a sua ordem de criação
 
 ## Controle de mudança e versionamento
-
-* v1.0: versão inicial feita pelo Dev
+O controle de mudança e versionamento será feito pela opção "revisions", onde estarão sendo controlados das maneiras abaixo:<Br>
+* v1.0: versão inicial feita pelo Dev  
 * v1.01 - v1.0x: versão revisada pelo PO com a marcação do que deve ser alterado.
-* v1.1 - v1.x: versão alterada pelo Dev após orientações do PO
+* v1.1 - v1.x: versão alterada pelo Dev após orientações do PO.
 * v1.x (baseline): versão final da IC's
-* v0.0 ou n/d: Alterações não relacionadas ao foco principal da IC
+* n/d: Alterações não relacionadas ao foco principal da IC
