@@ -17,7 +17,7 @@ Coeficiente | PA | DA | PUC
 Total PUC = 13 
 
 ## Estimativa de Esforço, Prazo e Custos
-1 PUC = 20h
+1 PUC = 20h <br/>
 3 TEAM MEMBERS = 24h de trabalho por dia
 
 UCS | Esforço | Prazo | Custo
