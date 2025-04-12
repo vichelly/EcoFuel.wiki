@@ -17,6 +17,7 @@ Coeficiente | PA | DA | PUC
 Total PUC = 13 
 
 ## Estimativa de Esforço, Prazo e Custos
+1 PUC = 20h
 
 UCS | Esforço | Prazo | Custo
 -- | -- | -- | --
