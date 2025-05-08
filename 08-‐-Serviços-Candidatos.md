@@ -2,16 +2,15 @@
 
 Operação Candidata | Modelo To Be | Casos de Uso
 -- | -- | --
-Buscar Informações de postos por localização | API: Obtém informações dos postos | Implícito em UC-02: Buscar dados de postos próximos
-Calcular melhor custo beneficio entre postos | APP: Realiza comparações com os dados da API | Necessário para UC-01 Requisita Custo-Benefício / UC-03 Visualizar
-Buscar histórico de preços combustível | API: Obtém informações dos preços... | Implícito em UC-02: Enviar dados dos preços
-Gerar gráfico histórico de preços | APP: Realiza a criação do gráfico | Necessário para UC-03 Visualizar gráfico
-Autenticar Usuário | APP: Requisita verificação no sistema | UC-03 Realizar Login
-Cadastrar novo usuário | APP: Recebe confirmação de cadastro | UC-02 Realizar cadastro
-Atualizar preferencias de notificação | APP: Configurações de notificações do usuário | UC-02 Solicitar notificações
-Enviar notificação de mudança de preço | Implícito na ação "Email/push para usuários..." | Implícito na execução de UC-03 Envia notificação
-Coletar dados de cadastro | Implícito antes de "Recebe confirmação de cadastro" | Implícito na interação de UC-02 Realizar cadastro
-Coletar credenciais de login | Implícito antes de "Requisita verificação no sistema" | Implícito na interação de UC-03 Realizar Login
+Buscar Informações de postos por localização | API: Obtém informações dos postos | UC-01 Comparação de Combustíveis
+Calcular melhor custo beneficio entre postos | APP: Realiza comparações com os dados da API | UC-01 Comparação de Combustíveis
+Buscar histórico de preços combustível | API: Obtém informações dos preços dentro do período de 1 ano | UC-02 Gráfico de média histórica
+Gerar gráfico histórico de preços | APP: Realiza a criação do gráfico | UC-02 Gráfico de média histórica
+Cadastrar novo usuário | APP: Recebe confirmação de cadastro | UC-03 Cadastro no sistema
+Coletar credenciais de login | APP: Requisita verificação no sistema | UC-03 Cadastro no sistema
+Atualizar preferencias de notificação | APP: Configurações de notificações do usuário | UC-04 Notificações
+Enviar notificação de mudança de preço | APP: Email/push para usuários com as notificações ligadas | UC-04 Notificações
+
 
 ## Serviços Candidatos
 
