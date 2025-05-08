@@ -162,7 +162,7 @@ mais precisamente sua modelagem.
 
 ## Diagrama de Casos de uso
 
-![Diagrama de caso de uso (8)](https://github.com/user-attachments/assets/79f64e8e-a8ee-470c-b358-c9c3437dac70)
+![Diagrama de caso de uso (9)](https://github.com/user-attachments/assets/e87e685c-26c3-4891-a725-9d71c018fe3b)
 
 | Identificação | UC-01 Comparação de Combustíveis |
 | ---------------- | ------------------------------ |
@@ -182,21 +182,11 @@ mais precisamente sua modelagem.
 | *Fluxo Principal* | 1. O usuário requisita uma histórico de média de preço dos combustíveis<br> 2. O aplicativo recebe a solicitação do cliente <br>3. O aplicativo requisita os dados históricos de preço do combustível para a API.<br> 4. A API processa a solicitação e busca as informações. <br>5. A API retorna os dados ao aplicativo. <br>6. O aplicativo cria um gráfico com as informações recebidas da API.<Br> 7. O aplicativo fornece ao cliente o gráfico solicitado |
 | *Fluxo Alternativo* | - |
 
-| Identificação | UC-01 Cadastro no sistema |
+| Identificação | UC-03 Cadastro no sistema |
 | ---------------- | ------------------------------ |
-| *Descrição* | O usuário que deseja utilizar outras funcionalidades do aplicativo precisa ter um login |
+| *Descrição* |O usuário que deseja utilizar outras funcionalidades do aplicativo precisa ter um cadastro no sistema. |
 | *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Possuir o aplicativo |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a pagina de cadastro<br> 2. O aplicativo solicita os dados do usuário (nome, e-mail e senha) <br> 3. O usuário fornece os dados solicitados. <br>4. O aplicativo salva os dados do usuário e cria uma conta nova. <br> 5. Usuário recebe acesso ao seu usuário e a outras funcionalidades do aplicativo |
-| *Fluxo Alternativo* | - |
-| *Fluxo Exceção* | 1. Os dados fornecidos pelo usuário são inválidos. <Br>2. Retorna ao passo 2 do Fluxo Principal |
-
-| Identificação | UC-02 Realizar cadastro |
-| ---------------- | ------------------------------ |
-| *Descrição* | O usuário cria um cadastro no aplicativo. |
-| *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Usuário ter selecionado opção de cadastro |
+| *Pré-Condição* | Possuir o aplicativo|
 | *Pós-Condição* | - |
 | *Fluxo Principal* | 1. O usuário acessa a pagina de cadastro<br> 2. Os aplicativo solicita os dados do usuário (nome, e-mail e senha) <br> 3. O usuário fornece os dados solicitados. <br>4. O aplicativo salva os dados do usuário e cria uma conta nova. <br> 5. Usuário recebe acesso ao seu usuário e a outras funcionalidades do aplicativo |
 | *Fluxo Alternativo* | 1. O usuário já possui um cadastro <br>2. O usuário acessa a tela de login.<br> 3. O aplicativo solicita credenciais do usuário (e-mail e senha). <br>4. O usuário insere as informações e confirma o login.<br> 5. O sistema valida as credenciais. <br>6. O usuário obtém acesso ao sistema |
