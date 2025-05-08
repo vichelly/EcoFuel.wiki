@@ -162,78 +162,35 @@ mais precisamente sua modelagem.
 
 ## Diagrama de Casos de uso
 
-1.	Comparação de combustíveis<br><br>
-![Diagrama de caso de uso](https://github.com/user-attachments/assets/b4ed1811-5fbe-4fe4-a9a0-bcc78a2d72c6)<br><br>
+![Diagrama de caso de uso (8)](https://github.com/user-attachments/assets/79f64e8e-a8ee-470c-b358-c9c3437dac70)
 
-| Identificação | UC-01 Requisita combustível Melhor Custo-Benefício |
+| Identificação | UC-01 Comparação de Combustíveis |
 | ---------------- | ------------------------------ |
 | *Descrição* | O usuário solicita ao aplicativo a melhor opção de combustível em termos de custo-benefício. O sistema realiza a busca dos postos próximos e compara os preços e dados obtidos via API, retornando a melhor alternativa para abastecimento.|
-| *Atores* | Motorista/Empresas de Transporte |
+| *Atores* | Motorista/Empresas de Transporte e API|
 | *Pré-Condição* | Possuir o aplicativo |
 | *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário requisita a melhor opção de combustível<br> 2. Usuário fornece sua localização atual <br>3. Aplicativo recebe localização e armazena |
+| *Fluxo Principal* | 1. O usuário requisita a melhor opção de combustível<br> 2. Usuário fornece sua localização atual <br>3. Aplicativo recebe localização do usuário<br> 4. O aplicativo requisita a API os postos mais próximos com base na localização do usuário.<br> 5. A API busca as informações disponíveis e retorna os dados ao aplicativo. <br>6. O aplicativo recebe os dados dos postos, incluindo preços e disponibilidade. <br> 7. É realizada a comparação dos preços dos combustíveis e outros critérios relevantes. <br>8. O melhor custo-benefício é calculado <br>9. O resultado é apresentado ao usuário.|
 | *Fluxo Alternativo* | - |
 
-| Identificação | UC-02 Buscar dados de postos próximos |
-| ---------------- | ------------------------------ |
-| *Descrição* | A API fornece ao aplicativo os dados sobre os postos de combustíveis disponíveis na região do usuário. |
-| *Atores* | API |
-| *Pré-Condição* | Cliente ter fornecido localização |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo requisita os postos mais próximos com base na localização do usuário.<br> 2. A API busca as informações disponíveis e retorna os dados ao aplicativo. <br>3. O aplicativo recebe os dados dos postos, incluindo preços e disponibilidade. |
-| *Fluxo Alternativo* | - |
-
-| Identificação | UC-03 Visualizar comparação de dados |
-| ---------------- | ------------------------------ |
-| *Descrição* | O aplicativo compara os dados dos postos retornados pela API
-para indicar a melhor opção ao usuário |
-| *Atores* | Motoristas/Empresas de Transporte |
-| *Pré-Condição* | Cliente ter fornecido localização |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo recebe os dados dos postos mais próximos<br> 2. É realizada a comparação dos preços dos combustíveis e outros critérios relevantes. <br>3. O melhor custo-benefício é calculado <br>4. O resultado é apresentado ao usuário. |
-| *Fluxo Alternativo* | - |
-
-2.	Gráfico de média histórica<br><br>
-![Diagrama de caso de uso (1)](https://github.com/user-attachments/assets/90e32c45-b1b1-48d3-8c27-e96d847ed67c)<br><br>
-
-| Identificação | UC-01 Requisita histórico de preço |
+| Identificação | UC-02 Gráfico de média histórica |
 | ---------------- | ------------------------------ |
 | *Descrição* | O usuário solicita ao aplicativo a média dos preços de combustível dentro do período um ano |
-| *Atores* | Motorista/Empresas de Transporte |
+| *Atores* | Motorista/Empresas de Transporte e API |
 | *Pré-Condição* | Possuir o aplicativo |
 | *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a funcionalidade de busca média de preço de combustível<br> 2. O aplicativo recebe a solicitação do cliente |
+| *Fluxo Principal* | 1. O usuário requisita uma histórico de média de preço dos combustíveis<br> 2. O aplicativo recebe a solicitação do cliente <br>3. O aplicativo requisita os dados históricos de preço do combustível para a API.<br> 4. A API processa a solicitação e busca as informações. <br>5. A API retorna os dados ao aplicativo. <br>6. O aplicativo cria um gráfico com as informações recebidas da API.<Br> 7. O aplicativo fornece ao cliente o gráfico solicitado |
 | *Fluxo Alternativo* | - |
 
-| Identificação | UC-02 Enviar dados dos preços |
-| ---------------- | ------------------------------ |
-| *Descrição* | O aplicativo solicita à API informações sobre os preços do combustível ao longo do tempo. |
-| *Atores* | API |
-| *Pré-Condição* | Usuário ter acessado a aba de média de preços de combustível |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo requisita os dados históricos de preço do combustível para a API.<br> 2. A API processa a solicitação e busca as informações. <br>3. A API retorna os dados ao aplicativo. <br>4. O aplicativo cria um gráfico com as informações recebidas da API |
-| *Fluxo Alternativo* | - |
-
-| Identificação | UC-03 Visualizar gráfico |
-| ---------------- | ------------------------------ |
-| *Descrição* | O cliente visualiza o gráfico de histórico de preços |
-| *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Usuário ter acessado a aba de média de preços de combustível |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo mostra ao cliente o gráfico criado<br> 2. O usuário visualiza o gráfico |
-| *Fluxo Alternativo* | - |
-
-3.	Cadastro/Login no sistema<br><br>
-![Diagrama de caso de uso (6)](https://github.com/user-attachments/assets/192b384f-60b5-4656-affc-68c930649c69)<br><br>
-
-| Identificação | UC-01 Requisitar acesso ao sistema |
+| Identificação | UC-01 Cadastro no sistema |
 | ---------------- | ------------------------------ |
 | *Descrição* | O usuário que deseja utilizar outras funcionalidades do aplicativo precisa ter um login |
 | *Atores* | Motorista/Empresas de Transporte |
 | *Pré-Condição* | Possuir o aplicativo |
 | *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a tela de cadastro/login.<br> 2. O usuário escolhe a opção de realizar cadastro ou login. |
+| *Fluxo Principal* | 1. O usuário acessa a pagina de cadastro<br> 2. O aplicativo solicita os dados do usuário (nome, e-mail e senha) <br> 3. O usuário fornece os dados solicitados. <br>4. O aplicativo salva os dados do usuário e cria uma conta nova. <br> 5. Usuário recebe acesso ao seu usuário e a outras funcionalidades do aplicativo |
 | *Fluxo Alternativo* | - |
+| *Fluxo Exceção* | 1. Os dados fornecidos pelo usuário são inválidos. <Br>2. Retorna ao passo 2 do Fluxo Principal |
 
 | Identificação | UC-02 Realizar cadastro |
 | ---------------- | ------------------------------ |
@@ -242,54 +199,16 @@ para indicar a melhor opção ao usuário |
 | *Pré-Condição* | Usuário ter selecionado opção de cadastro |
 | *Pós-Condição* | - |
 | *Fluxo Principal* | 1. O usuário acessa a pagina de cadastro<br> 2. Os aplicativo solicita os dados do usuário (nome, e-mail e senha) <br> 3. O usuário fornece os dados solicitados. <br>4. O aplicativo salva os dados do usuário e cria uma conta nova. <br> 5. Usuário recebe acesso ao seu usuário e a outras funcionalidades do aplicativo |
-| *Fluxo Exceção* | 1. Os dados fornecidos pelo usuário são inválidos. <Br>2. Retorna ao passo 2 do Fluxo Principal |
+| *Fluxo Alternativo* | 1. O usuário já possui um cadastro <br>2. O usuário acessa a tela de login.<br> 3. O aplicativo solicita credenciais do usuário (e-mail e senha). <br>4. O usuário insere as informações e confirma o login.<br> 5. O sistema valida as credenciais. <br>6. O usuário obtém acesso ao sistema |
+| *Fluxo Exceção* | 1p. Os dados fornecidos pelo usuário são inválidos. <Br>2p. Retorna ao passo 2 do Fluxo Principal <br> 1a. Os dados fornecidos pelo usuário são inválidos. <Br>2a. Retorna ao passo 4 do Fluxo Alternativo |
 
-| Identificação | UC-03 Realizar login |
+| Identificação | UC-04 Notificações|
 | ---------------- | ------------------------------ |
-| *Descrição* | O usuário já possui um cadastro no aplicativo e quer acessa-lo |
-| *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Usuário ter selecionado opção de login |
+| *Descrição* | O usuário realiza login no sistema para acessar as configurações de notificações do aplicativo. |
+| *Atores* | Motorista/Empresas de Transporte e Plataformas de Notícias|
+| *Pré-Condição* | Possuir um cadastro|
 | *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a pagina de login<br> 2. Os aplicativo solicita as credenciais do usuário (e-mail e senha) <br> 3. O usuário fornece os dados solicitados. <br>4. O aplicativo confirma os dados do usuário. <br> 5. Usuário recebe acesso ao seu usuário e a outras funcionalidades do aplicativo |
-| *Fluxo Exceção* | 1. Os dados fornecidos pelo usuário são inválidos. <Br>2. Retorna ao passo 2 do Fluxo Principal |
-
-4.	Notificações<br><br>
-![Diagrama de caso de uso (7)](https://github.com/user-attachments/assets/198efc83-5678-4ed6-95f7-69f05d832cb2)<br><br>
-
-| Identificação | UC-01 Realizar Login |
-| ---------------- | ------------------------------ |
-| *Descrição* | O usuário realiza login no sistema para acessar as funcionalidades do aplicativo. |
-| *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Possuir o aplicativo |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a tela de login.<br> 2. O aplicativo solicita credenciais do usuário (e-mail e senha). 3. O usuário insere as informações e confirma o login.<br> 4. O sistema valida as credenciais. <br>5. O usuário obtém acesso ao sistema |
-| *Fluxo Alternativo* | - |
-
-| Identificação | UC-02 Solicitar Notificações |
-| ---------------- | ------------------------------ |
-| *Descrição* | O usuário pode ativar notificações para ser informado sobre mudanças nos preços dos combustíveis. |
-| *Atores* | Motorista/Empresas de Transporte |
-| *Pré-Condição* | Possuir cadastro no aplicativo |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O usuário acessa a opção de notificações no aplicativo.<br> 2. O sistema exibe opções de personalização (exemplo: tipo de combustível, frequência de notificações).<br> 3. O usuário seleciona as configurações desejadas.<br> 4.	O sistema salva as configurações do usuário. |
-| *Fluxo Alternativo* | - |
-
-| Identificação | UC-03 Enviar notificação de atualização  |
-| ---------------- | ------------------------------ |
-| *Descrição* | O aplicativo recebe atualizações de preços dos combustíveis e envia notificações para os usuários cadastrados. |
-| *Atores* | Plataforma de Notícias |
-| *Pré-Condição* | - |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. A plataforma de notícias detecta mudanças nos preços dos combustíveis.<br> 2.A informação é enviada para o aplicativo. <br>3. O sistema verifica quais usuários ativaram as notificações.<br> 4. O sistema prepara notificações personalizadas para os usuários com notificações |
-| *Fluxo Alternativo* | - |
-
-| Identificação | UC-04 Visualizar notificações |
-| ---------------- | ------------------------------ |
-| *Descrição* | O aplicativo envia notificações personalizadas para os usuários via push no celular ou e-mail. |
-| *Atores* | Motoristas/Empresas de Transporte |
-| *Pré-Condição* | Usuário ter ligados as notificações |
-| *Pós-Condição* | - |
-| *Fluxo Principal* | 1. O aplicativo formata a noticia recebida e envia a notificação ao usuário <br>2. O usuário recebe a notificação via push/e-mail e pode visualizar a informação sobre mudanças nos preços dos combustíveis. |
+| *Fluxo Principal* | 1. O usuário faz login no sistema <Br>2. O usuário acessa a opção de notificações no aplicativo.<br> 3. O sistema exibe opções de personalização (exemplo: tipo de combustível, frequência de notificações).<br> 4. O usuário seleciona as configurações desejadas.<br> 5. O sistema salva as configurações do usuário.<br> 6. A plataforma de notícias detecta mudanças nos preços dos combustíveis.<br> 7. A informação é enviada para o aplicativo. <br>8. O sistema verifica quais usuários ativaram as notificações.<br> 9. O sistema prepara notificações personalizadas para os usuários com notificações <Br> 10. O aplicativo formata a noticia recebida e envia a notificação ao usuário <br>11. O usuário recebe a notificação via push/e-mail e pode visualizar a informação sobre mudanças nos preços dos combustíveis.|
 | *Fluxo Alternativo* | - |
 
 ## Especificação das Regras de Negócio
