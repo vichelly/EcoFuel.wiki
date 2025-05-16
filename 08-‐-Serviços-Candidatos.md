@@ -14,7 +14,7 @@ Enviar notificação de mudança de preço | APP: Email/push para usuários com 
 
 ## Serviços Candidatos
 
-![Classe UML (1)](https://github.com/user-attachments/assets/de5daf62-aad2-48c6-97ac-e97260c7bb86)
+![image](https://github.com/user-attachments/assets/dd720500-5fbd-4ff9-996d-e0bfe7ed3159)
 
 ## Camada de Serviços
 
