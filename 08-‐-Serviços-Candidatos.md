@@ -18,7 +18,7 @@ Enviar notificação de mudança de preço | APP: Email/push para usuários com 
 
 ## Camada de Serviços
 
-![Classe UML (2)](https://github.com/user-attachments/assets/c2cdc9c0-c65a-4d87-a19b-3a183aca6a5b)
+![image](https://github.com/user-attachments/assets/a79b4afa-a7a8-48e8-b7a5-6e77b5199577)
 
 ## Análise de Gaps
 
